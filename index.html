@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ELSİ Elektrik Sistemleri | Kablo Donanımı Üretimi, Bursa</title>
+<meta name="description" content="ELSİ Elektrik Sistemleri: 1995'ten beri Bursa'da otomotiv, ev gereçleri ve iş makineleri için kablo donanımı. Otomatik krimp kontrolü, poka-yoke ve %100 elektriksel test.">
+<meta name="theme-color" content="#14201b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314201b'/%3E%3Cpath d='M6 20h8l4-8h8' stroke='%23ffb21a' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400;600;800&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef0ea; --paper:#f8f9f5; --ink:#14201b; --muted:#56615b; --line:rgb(20 32 27 / .14);
+  --board:#1d2e27; --board2:#24382f; --hole:#2f4a3e; --peg:#c9cfc8;
+  --sig:#ffb21a; --ok:#3ddc84; --fail:#ff5a4a;
+  --w-red:#e2402f; --w-blk:#0c0f0e; --w-blu:#2f7de1; --w-yel:#f2c230; --w-grn:#38b36a; --w-wht:#e9ece6;
+  --display:"Tektur",system-ui,sans-serif; --body:"Mulish",system-ui,sans-serif;
+  --pad:clamp(16px,4vw,56px); --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+svg{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.lab{font:600 12px var(--display);letter-spacing:.08em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;line-height:1}
+:focus-visible{outline:2px solid var(--sig);outline-offset:3px;border-radius:2px}
+
+header{position:sticky;top:0;z-index:20;background:rgb(238 240 234 / .9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px var(--display);letter-spacing:.02em}
+.brand svg{width:30px;height:30px}
+.brand small{display:block;font:600 10px var(--display);letter-spacing:.12em;color:var(--muted)}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.right{display:flex;gap:10px;align-items:center}
+.lang{appearance:none;border:1px solid var(--line);background:transparent;border-radius:6px;height:38px;padding:0 10px;font:600 12px var(--display);letter-spacing:.08em;cursor:pointer;color:var(--ink)}
+.lang:hover{border-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;font:600 15px var(--body);border:0;cursor:pointer;transition:background .25s,color .25s}
+.btn:hover{background:var(--sig);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+@media (max-width:900px){nav{display:none}}
+@media (max-width:440px){.bar .btn{display:none}}
+
+.hero{padding:clamp(36px,6vw,84px) 0 clamp(40px,6vw,80px)}
+.hero-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.eyebrow{display:flex;gap:10px;align-items:center;color:var(--muted);margin-bottom:20px}
+.eyebrow b{width:10px;height:10px;border-radius:2px;background:var(--ok);box-shadow:0 0 0 3px rgb(61 220 132 / .25)}
+h1{font-size:clamp(42px,6.8vw,92px);line-height:.92}
+h1 em{font-style:normal;color:var(--board);background:linear-gradient(transparent 62%,var(--sig) 62%,var(--sig) 90%,transparent 90%)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:32em;margin:24px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;color:var(--muted)}
+.facts span strong{color:var(--ink)}
+
+/* formboard */
+.board{background:var(--board);border-radius:10px;padding:14px;color:#dfe6e1;box-shadow:0 30px 60px -30px rgb(20 32 27 / .55)}
+.board-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 4px 10px;flex-wrap:wrap}
+.board-top .lab{color:#9fb1a7}
+.led{display:inline-flex;align-items:center;gap:8px}
+.led i{width:9px;height:9px;border-radius:50%;background:#56615b;transition:background .2s,box-shadow .2s}
+.led.run i{background:var(--sig);box-shadow:0 0 10px var(--sig)}
+.led.pass i{background:var(--ok);box-shadow:0 0 10px var(--ok)}
+.led.fail i{background:var(--fail);box-shadow:0 0 10px var(--fail)}
+#hv{width:100%;height:auto;background:var(--board2);border-radius:6px}
+.wire{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;transition:opacity .3s}
+.wire.dim{opacity:.22}
+.probe{fill:none;stroke:var(--sig);stroke-width:6;stroke-linecap:round;filter:drop-shadow(0 0 4px var(--sig))}
+.pin{fill:#5d6e66;transition:fill .25s}
+.pin.ok{fill:var(--ok)} .pin.bad{fill:var(--fail)} .pin.on{fill:var(--sig)}
+.conn{fill:#0f1814;stroke:#4c6358;stroke-width:1.5}
+.ctext{fill:#9fb1a7;font:600 11px var(--display);letter-spacing:.06em}
+.board-ctl{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start;margin-top:12px}
+.circuits{display:flex;flex-wrap:wrap;gap:6px}
+.cbtn{appearance:none;border:1px solid #3a5146;background:#16241e;color:#dfe6e1;border-radius:5px;padding:6px 9px;font:600 11px var(--display);letter-spacing:.04em;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.cbtn i{width:14px;height:4px;border-radius:2px}
+.cbtn:hover,.cbtn[aria-pressed=true]{border-color:var(--sig);color:#fff}
+.cbtn.ok{box-shadow:inset 0 -2px 0 var(--ok)}
+.runbtn{appearance:none;border:0;background:var(--sig);color:var(--ink);border-radius:6px;height:38px;padding:0 14px;font:800 12px var(--display);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.runbtn:hover{background:#fff}
+.log{margin-top:10px;background:#0d1612;border-radius:5px;padding:8px 10px;font:400 12px/1.6 var(--display);color:#9fb1a7;height:78px;overflow:hidden}
+.log b{color:var(--ok);font-weight:600} .log s{color:var(--fail);text-decoration:none;font-weight:600}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+@media (max-width:460px){.board-ctl{grid-template-columns:1fr}.runbtn{width:100%}}
+
+section{padding:clamp(56px,8vw,112px) 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:clamp(28px,4vw,52px)}
+.head h2{font-size:clamp(32px,4.6vw,60px)}
+.head p{color:var(--muted);max-width:34em}
+.head .lab{color:var(--muted);display:block;margin-bottom:12px}
+@media (max-width:760px){.head{grid-template-columns:1fr}}
+
+.sectors{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sec{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:22px 20px 24px;transition:transform .25s,border-color .25s}
+.sec:hover{transform:translateY(-3px);border-color:var(--ink)}
+.sec svg{width:56px;height:56px;margin-bottom:18px}
+.sec h3{font-size:20px;margin-bottom:8px}
+.sec p{color:var(--muted);font-size:15px}
+@media (max-width:980px){.sectors{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.sectors{grid-template-columns:1fr}}
+
+.caps{margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.caps li{list-style:none;padding:16px 12px 16px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:baseline;font-weight:600}
+.caps li span{font:600 11px var(--display);color:var(--muted);min-width:2.4em}
+@media (max-width:860px){.caps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.caps{grid-template-columns:1fr}}
+
+.dark{background:var(--board);color:#e6ece8}
+.dark .head p,.dark .head .lab{color:#9fb1a7}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s;position:relative}
+.step{padding:22px 18px 0 0;position:relative;border-top:2px solid #3a5146}
+.step::before{content:"";position:absolute;left:0;top:-2px;height:2px;width:100%;background:var(--sig);transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.2,.7,.1,1)}
+.step.on::before{transform:none}
+.step .n{font:800 13px var(--display);color:var(--sig);letter-spacing:.08em}
+.step h3{font-size:20px;margin:10px 0 8px}
+.step p{color:#b5c3bb;font-size:15px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:24px 18px}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.num{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:22px 20px}
+.num strong{display:block;font:800 clamp(34px,4vw,50px)/1 var(--display);letter-spacing:-.02em;margin-bottom:10px}
+.num strong small{font-size:.45em;margin-left:4px;color:var(--muted)}
+.num p{color:var(--muted);font-size:15px}
+.certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.certs span{border:1.5px solid var(--ink);border-radius:999px;padding:7px 14px;font:600 13px var(--display);letter-spacing:.04em}
+.pol{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:clamp(36px,5vw,56px)}
+.pol h3{font-size:22px;margin-bottom:12px}
+.pol li{list-style:none;padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted);display:flex;gap:10px}
+.pol li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;background:var(--w-grn)}
+@media (max-width:900px){.why{grid-template-columns:1fr 1fr}.pol{grid-template-columns:1fr}}
+@media (max-width:420px){.why{grid-template-columns:1fr}}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px)}
+.clist li{list-style:none;padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:110px 1fr;gap:12px}
+.clist .lab{color:var(--muted);padding-top:3px}
+.clist a{text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.clist a:hover{text-decoration:underline}
+form{display:grid;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,3vw,30px)}
+label{display:grid;gap:6px;font:600 12px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{font:400 16px var(--body);color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:5px;padding:11px 12px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sig);border-color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.note{font-size:13px;color:var(--muted)}
+@media (max-width:760px){.contact-grid{grid-template-columns:1fr}}
+@media (max-width:480px){.row2{grid-template-columns:1fr}.clist li{grid-template-columns:1fr;gap:2px}}
+
+footer{background:var(--ink);color:#b5c3bb;padding:40px 0 70px;font-size:14px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.foot strong{color:#fff;font-family:var(--display)}
+.demo{position:fixed;right:14px;bottom:14px;z-index:30;background:var(--sig);color:var(--ink);border-radius:999px;padding:7px 13px;font:800 11px var(--display);letter-spacing:.08em;text-transform:uppercase;box-shadow:0 6px 20px rgb(0 0 0 / .2)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.1,1),transform .8s cubic-bezier(.2,.7,.1,1)}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="ELSİ Elektrik Sistemleri, başa dön">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="var(--ink)"/><path d="M6 20h8l4-8h8" stroke="var(--sig)" stroke-width="3" fill="none"/></svg>
+      <span>ELSİ<small>ELEKTRİK SİSTEMLERİ</small></span>
+    </a>
+    <nav aria-label="Ana menü">
+      <a href="#urunler">Ürünler</a><a href="#surec">Üretim</a><a href="#kalite">Kalite</a><a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="right">
+      <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+      <a class="btn" href="#iletisim" data-i18n="ctaTop">Teklif isteyin</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-top:clamp(36px,6vw,84px)">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <p class="eyebrow lab"><b></b><span data-i18n="eyebrow">Hasanağa OSB · Bursa · 1995'ten beri</span></p>
+      <h1 data-i18n-html="h1">Her devre, sevkiyattan önce <em>test edilir.</em></h1>
+      <p class="lead" data-i18n="lead">Otomotiv, ev gereçleri ve ağır iş makineleri için güç ve sinyal kablo donanımları. Kesimden krimpe, montajdan %100 elektriksel teste kadar tek çatı altında.</p>
+      <div class="cta">
+        <a class="btn" href="#iletisim" data-i18n="cta1">Teknik resminizi gönderin</a>
+        <a class="btn ghost" href="#urunler" data-i18n="cta2">Ürün grupları</a>
+      </div>
+      <div class="facts lab">
+        <span><strong>%65+</strong> <span data-i18n="f1">ihracat</span></span>
+        <span><strong>15.000 m²</strong> <span data-i18n="f2">kapalı alan</span></span>
+        <span><strong>IATF 16949</strong></span>
+      </div>
+    </div>
+
+    <div class="board reveal" aria-label="Etkileşimli kablo donanımı test masası">
+      <div class="board-top">
+        <span class="lab" data-i18n="bTitle">Form tahtası · süreklilik testi</span>
+        <span class="led lab" id="led"><i></i><span id="ledTxt">HAZIR</span></span>
+      </div>
+      <svg id="hv" viewBox="0 0 640 400" role="img" aria-labelledby="hvT">
+        <title id="hvT">Bir kablo donanımının form tahtası üzerindeki çizimi: X1 ana konnektöründen dört konnektöre giden altı devre</title>
+        <defs><pattern id="holes" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.6" fill="var(--hole)"/></pattern></defs>
+        <rect width="640" height="400" fill="url(#holes)"/>
+        <g id="wires"></g>
+        <g id="tape"></g>
+        <g id="conns"></g>
+        <path id="probe" class="probe" d="" style="opacity:0"/>
+      </svg>
+      <div class="board-ctl">
+        <div class="circuits" id="circuits" role="group" aria-label="Devre seçimi"></div>
+        <button class="runbtn" id="run" type="button" data-i18n="run">Testi başlat</button>
+      </div>
+      <div class="log" id="log" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="urunler">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="lab">Ürünler</span><h2>Dört sektör, tek disiplin: kablo donanımı</h2></div>
+      <p>Müşterinin çizimine göre seri üretilen güç ve sinyalizasyon ağları. Türk ve Avrupalı müşteriler için, tasarım aşamasında destekle başlayan bir ilişki.</p>
+    </div>
+    <div class="sectors">
+      <article class="sec reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="22" width="48" height="16" rx="6" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M12 22l6-10h20l6 10" fill="none" stroke="var(--ink)" stroke-width="2.5"/><circle cx="15" cy="40" r="5" fill="var(--sig)"/><circle cx="41" cy="40" r="5" fill="var(--sig)"/></svg>
+        <h3>Otomotiv</h3><p>Araç içi güç ve sinyal hatları için kablo takımları; IATF 16949'a uygun süreçlerle.</p>
+      </article>
+      <article class="sec reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="12" y="6" width="32" height="44" rx="3" fill="none" stroke="var(--ink)" stroke-width="2.5"/><circle cx="28" cy="32" r="10" fill="none" stroke="var(--ink)" stroke-width="2.5"/><circle cx="28" cy="32" r="4" fill="var(--sig)"/><path d="M18 13h8" stroke="var(--ink)" stroke-width="2.5"/></svg>
+        <h3>Ev gereçleri</h3><p>Beyaz eşya ve ısıtma cihazları için iç bağlantı donanımları ve alt komponentler.</p>
+      </article>
+      <article class="sec reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 42h30V28l-8-8H14v22" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M36 30l12-14 4 4-10 16" fill="none" stroke="var(--ink)" stroke-width="2.5"/><rect x="6" y="42" width="34" height="8" rx="4" fill="var(--sig)"/></svg>
+        <h3>Ağır iş makineleri</h3><p>Büyük kesitli kablolar, dış etkenlere karşı korunan yarı mamuller ve sağlam bağlantılar.</p>
+      </article>
+      <article class="sec reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="16" width="22" height="24" rx="2" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M14 22v12M20 22v12M26 22v12" stroke="var(--sig)" stroke-width="3"/><path d="M30 28h18" stroke="var(--ink)" stroke-width="4"/></svg>
+        <h3>Alt komponentler</h3><p>IDC soket montajı, enjeksiyonla kalıplanmış bağlantılar ve özel uç işlemleri.</p>
+      </article>
+    </div>
+    <ul class="caps reveal" aria-label="Üretim yetkinlikleri">
+      <li><span>01</span>Otomatik krimp kontrollü kesme / çakma</li>
+      <li><span>02</span>Form montajlama</li>
+      <li><span>03</span>Plastik enjeksiyon</li>
+      <li><span>04</span>Hotmelt enjeksiyon</li>
+      <li><span>05</span>Çift komponentli epoksi yalıtım</li>
+      <li><span>06</span>Ultrasonik kaynak</li>
+      <li><span>07</span>Otomatik lehim robotu</li>
+      <li><span>08</span>Örgü makinesi</li>
+      <li><span>09</span>IDC soket montajı</li>
+      <li><span>10</span>Montaj esnasında test</li>
+      <li><span>11</span>%100 elektriksel test</li>
+      <li><span>12</span>Büyük çaplı kablolar</li>
+    </ul>
+  </div>
+</section>
+
+<section class="dark" id="surec">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="lab">Üretim süreci</span><h2>Bakır telden test edilmiş donanıma</h2></div>
+      <p>Her adımda hatayı bir sonraki adıma taşımamak için kurulmuş bir akış: makinede ölçüm, tahtada poka-yoke, sonda tam test.</p>
+    </div>
+    <div class="steps" id="steps">
+      <div class="step"><span class="n">01</span><h3>Kesme &amp; çakma</h3><p>Kablolar ölçüsünde kesilir, terminaller krimplenir; krimp yüksekliği makinede otomatik kontrol edilir.</p></div>
+      <div class="step"><span class="n">02</span><h3>Uç işlemleri</h3><p>Ultrasonik kaynak, lehim robotu ve IDC soket montajı ile ara bağlantılar hazırlanır.</p></div>
+      <div class="step"><span class="n">03</span><h3>Form montajı</h3><p>Donanım, ölçülü form tahtası üzerinde dizilir; poka-yoke düzenekleri yanlış takmayı engeller.</p></div>
+      <div class="step"><span class="n">04</span><h3>Koruma</h3><p>Örgü, hotmelt ya da plastik enjeksiyon ve epoksi yalıtımla dış etkenlere karşı korunur.</p></div>
+      <div class="step"><span class="n">05</span><h3>%100 test</h3><p>Her donanımın her devresi elektriksel testten geçer; geçmeyen sevk edilmez.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="kalite">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="lab">Neden ELSİ</span><h2>Ölçek, sertifika ve ihracat deneyimi</h2></div>
+      <p>Bursa'nın otomotiv ve lojistik ağının ortasında; dünya çapında satış ve tedarik yapabilecek kapasitede.</p>
+    </div>
+    <div class="why">
+      <div class="num reveal"><strong>1995</strong><p>Bursa'da kuruluş; o günden bu yana kablo takımı üretimi.</p></div>
+      <div class="num reveal"><strong>%65<small>+</small></strong><p>Ticaretin en az üçte ikisi ihracat.</p></div>
+      <div class="num reveal"><strong>19.000<small>m²</small></strong><p>Toplam alan; bunun 15.000 m²'si kapalı üretim alanı.</p></div>
+      <div class="num reveal"><strong>~450</strong><p>Kişilik ekip ile seri üretim.</p></div>
+    </div>
+    <div class="certs reveal" aria-label="Kalite sistemleri"><span>ISO 9001</span><span>IATF 16949</span><span>ISO 14001</span></div>
+    <div class="pol">
+      <div class="reveal"><h3>Kalite politikası</h3><ul>
+        <li>Müşteri taleplerini zamanında ve hatasız karşılamak</li>
+        <li>Yüksek teknolojiyle, çevreyle uyum içinde üretmek</li>
+        <li>Tedarikçileri geliştirmek, ürün emniyeti şartlarını sağlamak</li>
+      </ul></div>
+      <div class="reveal"><h3>Çevre &amp; etik</h3><ul>
+        <li>Atıkların ayrıştırılması ve bertarafının takibi</li>
+        <li>Enerji kayıplarını ve doğal kaynak tüketimini azaltmak</li>
+        <li>Rüşvet karşıtı, adil ve güvenilir ticaret ilkeleri</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="lab" data-i18n="cLab">İletişim</span><h2 data-i18n="cH">Yeni bir donanım projesi mi var?</h2></div>
+      <p data-i18n="cP">Teknik resim, yıllık adet ve hedef tarih yeterli. Mühendislik ekibimiz fizibilite ve teklif için dönüş yapsın.</p>
+    </div>
+    <div class="contact-grid">
+      <ul class="clist reveal">
+        <li><span class="lab" data-i18n="lTel">Telefon</span><a href="tel:+902242197700">+90 224 219 77 00</a></li>
+        <li><span class="lab" data-i18n="lFax">Faks</span><span>+90 224 219 77 08</span></li>
+        <li><span class="lab" data-i18n="lMail">E-posta</span><a href="mailto:elsi@elsigroup.com">elsi@elsigroup.com</a></li>
+        <li><span class="lab" data-i18n="lAdr">Adres</span><a href="https://www.google.com/maps/search/?api=1&query=Elsi+Elektrik+Sistemleri+Hasana%C4%9Fa+OSB+Nil%C3%BCfer+Bursa" target="_blank" rel="noopener">Hasanağa OSB, HOSAB Caddesi No: 3/5, 16149 Nilüfer / Bursa</a></li>
+      </ul>
+      <form class="reveal" id="form">
+        <div class="row2">
+          <label><span data-i18n="fName">Ad / Firma</span><input name="ad" required autocomplete="organization"></label>
+          <label><span data-i18n="fMail">E-posta</span><input name="mail" type="email" required autocomplete="email"></label>
+        </div>
+        <div class="row2">
+          <label><span data-i18n="fSec">Sektör</span><select name="sektor">
+            <option>Otomotiv</option><option>Ev gereçleri</option><option>İş makineleri</option><option>Diğer</option>
+          </select></label>
+          <label><span data-i18n="fQty">Yıllık adet</span><input name="adet" inputmode="numeric"></label>
+        </div>
+        <label><span data-i18n="fMsg">Proje notu</span><textarea name="not" rows="4"></textarea></label>
+        <button class="btn" type="submit" data-i18n="fBtn">E-posta taslağı oluştur</button>
+        <p class="note" data-i18n="fNote">Form, e-posta uygulamanızda hazır bir mesaj açar; teknik resminizi ekleyip gönderebilirsiniz.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>ELSİ Elektrik Sistemleri</strong><br>Kablo donanımı · Hasanağa OSB, Nilüfer / Bursa</div>
+    <div>© 2026 ELSİ Elektrik Sistemleri</div>
+  </div>
+</footer>
+<div class="demo" aria-hidden="true">Tasarım önerisi</div>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p && p.appendChild(e); return e; };
+
+  // --- harness geometry (viewBox 640x400) ---
+  const X1 = {x:40, y:150, w:40, h:100, n:6, label:'X1', side:'r'};
+  const C = {
+    X2:{x:190, y:28, w:60, h:30, n:2, label:'X2', side:'b'},
+    X3:{x:300, y:342, w:60, h:30, n:2, label:'X3', side:'t'},
+    X4:{x:430, y:28, w:40, h:30, n:1, label:'X4', side:'b'},
+    X5:{x:570, y:180, w:40, h:40, n:1, label:'X5', side:'l'}
+  };
+  const lane = i => 186 + i * 6;           // wire lanes inside trunk
+  const x1pin = i => ({x: X1.x + X1.w, y: X1.y + 12 + i * 15.2});
+  const cpin = (c, k) => {
+    if (c.side === 'b') return {x: c.x + (c.w / (c.n + 1)) * (k + 1), y: c.y + c.h};
+    if (c.side === 't') return {x: c.x + (c.w / (c.n + 1)) * (k + 1), y: c.y};
+    return {x: c.x, y: c.y + (c.h / (c.n + 1)) * (k + 1)};
+  };
+  const W = [
+    {id:'K1', col:'--w-red', to:'X2', k:0, fn:'+12V besleme', en:'+12V supply'},
+    {id:'K2', col:'--w-blk', to:'X2', k:1, fn:'Şase', en:'Ground'},
+    {id:'K3', col:'--w-blu', to:'X3', k:0, fn:'Sinyal A', en:'Signal A'},
+    {id:'K4', col:'--w-yel', to:'X3', k:1, fn:'Sinyal B', en:'Signal B'},
+    {id:'K5', col:'--w-grn', to:'X4', k:0, fn:'Sensör', en:'Sensor'},
+    {id:'K6', col:'--w-wht', to:'X5', k:0, fn:'Veri', en:'Data'}
+  ];
+  W.forEach((w, i) => {
+    const a = x1pin(i), b = cpin(C[w.to], w.k), y = lane(i), bx = b.x;
+    w.d = w.to === 'X5'
+      ? `M${a.x} ${a.y} C${a.x+30} ${a.y} ${a.x+40} ${y} ${a.x+70} ${y} L${b.x-40} ${y} C${b.x-20} ${y} ${b.x-20} ${b.y} ${b.x} ${b.y}`
+      : `M${a.x} ${a.y} C${a.x+30} ${a.y} ${a.x+40} ${y} ${a.x+70} ${y} L${bx - 26} ${y} Q${bx} ${y} ${bx} ${y + (b.y < y ? -26 : 26)} L${bx} ${b.y}`;
+  });
+  const gW = document.getElementById('wires'), gT = document.getElementById('tape'), gC = document.getElementById('conns');
+  // bundle sleeve under wires
+  el('path', {d:'M110 201 L548 201', stroke:'#0b120f', 'stroke-width':44, 'stroke-linecap':'round', opacity:.35}, gW);
+  W.forEach(w => { w.el = el('path', {d:w.d, class:'wire', stroke:`var(${w.col})`}, gW); });
+  // tape wraps + formboard pegs (U-forks)
+  [150, 280, 390, 500].forEach(x => {
+    el('rect', {x:x-5, y:180, width:10, height:42, rx:2, fill:'#0f1814', opacity:.85}, gT);
+    el('path', {d:`M${x-12} 232 v14 M${x+12} 232 v14 M${x-12} 246 h24`, stroke:'var(--peg)', 'stroke-width':3, fill:'none', 'stroke-linecap':'round'}, gT);
+  });
+  [[C.X2.x+30, 92], [C.X4.x+20, 92], [C.X3.x+30, 300]].forEach(([x, y]) => {
+    el('path', {d:`M${x-16} ${y-8} h-6 v16 h6 M${x+16} ${y-8} h6 v16 h-6`, stroke:'var(--peg)', 'stroke-width':2.5, fill:'none'}, gT);
+  });
+  const drawConn = (c, pins) => {
+    el('rect', {x:c.x, y:c.y, width:c.w, height:c.h, rx:4, class:'conn'}, gC);
+    const t = el('text', {class:'ctext', x:c.side === 'l' ? c.x + 6 : c.x + c.w / 2 - 8, y:c.side === 'b' ? c.y - 8 : c.side === 't' ? c.y + c.h + 16 : c.y - 8}, gC);
+    if (c === X1) { t.setAttribute('x', c.x + 4); t.setAttribute('y', c.y - 10); }
+    t.textContent = c.label;
+    return pins.map(p => el('circle', {cx:p.x, cy:p.y, r:4, class:'pin'}, gC));
+  };
+  const x1Pins = drawConn(X1, W.map((_, i) => x1pin(i)));
+  const cPins = {};
+  for (const k in C) cPins[k] = drawConn(C[k], Array.from({length:C[k].n}, (_, j) => cpin(C[k], j)));
+  W.forEach((w, i) => { w.pA = x1Pins[i]; w.pB = cPins[w.to][w.k]; });
+
+  // --- i18n (hero + contact) ---
+  const T = {
+    en:{eyebrow:"Hasanağa OIZ · Bursa · since 1995", h1:'Every circuit is tested <em>before it ships.</em>', lead:"Power and signal wire harnesses for automotive, home appliances and heavy machinery. From cutting and crimping to assembly and 100% electrical testing, under one roof.", cta1:"Send your drawing", cta2:"Product groups", ctaTop:"Request a quote", f1:"exports", f2:"covered area", bTitle:"Formboard · continuity test", run:"Run test", cLab:"Contact", cH:"Got a new harness project?", cP:"A drawing, annual volume and target date are enough. Our engineers will come back with feasibility and a quote.", lTel:"Phone", lFax:"Fax", lMail:"E-mail", lAdr:"Address", fName:"Name / Company", fMail:"E-mail", fSec:"Sector", fQty:"Annual volume", fMsg:"Project note", fBtn:"Create e-mail draft", fNote:"The form opens a ready message in your mail app; attach your drawing and send."},
+    tr:{}
+  };
+  document.querySelectorAll('[data-i18n],[data-i18n-html]').forEach(e => { const k = e.dataset.i18n || e.dataset.i18nHtml; T.tr[k] = e.dataset.i18nHtml ? e.innerHTML : e.textContent; });
+  let lang = 'tr';
+  const L = {tr:{ready:'HAZIR', run:'TEST', pass:'GEÇTİ', fail:'HATA', ok:'süreklilik OK', open:'açık devre!', all:'6/6 devre geçti. Etiketlenebilir.', pick:'Bir devre seçin ya da tüm testi başlatın.'},
+             en:{ready:'READY', run:'TESTING', pass:'PASS', fail:'FAIL', ok:'continuity OK', open:'open circuit!', all:'6/6 circuits passed. Ready to label.', pick:'Pick a circuit or run the full test.'}};
+  const langBtn = document.getElementById('lang');
+  langBtn.addEventListener('click', () => {
+    lang = lang === 'tr' ? 'en' : 'tr';
+    document.documentElement.lang = lang;
+    langBtn.textContent = lang === 'tr' ? 'EN' : 'TR';
+    langBtn.setAttribute('aria-label', lang === 'tr' ? 'Switch to English' : 'Türkçeye geç');
+    document.querySelectorAll('[data-i18n]').forEach(e => e.textContent = T[lang][e.dataset.i18n]);
+    document.querySelectorAll('[data-i18n-html]').forEach(e => e.innerHTML = T[lang][e.dataset.i18nHtml]);
+    W.forEach(w => w.btn.querySelector('span').textContent = `${w.id} · ${lang === 'tr' ? w.fn : w.en}`);
+    if (!busy) { const st = led.classList.contains('pass') ? 'pass' : led.classList.contains('fail') ? 'fail' : ''; ledTxt.textContent = st ? L[lang][st] : L[lang].ready; }
+  });
+
+  // --- test bench ---
+  const log = document.getElementById('log'), led = document.getElementById('led'), ledTxt = document.getElementById('ledTxt'), probe = document.getElementById('probe');
+  const setLed = (cls, txt) => { led.className = 'led lab ' + cls; ledTxt.textContent = txt; };
+  const say = html => { log.insertAdjacentHTML('afterbegin', `<div>${html}</div>`); while (log.children.length > 4) log.lastChild.remove(); };
+  say(L.tr.pick);
+  let busy = false;
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const focusW = w => W.forEach(o => o.el.classList.toggle('dim', w && o !== w));
+  function trace(w){
+    return new Promise(res => {
+      w.pA.classList.add('on');
+      if (reduce) { w.pB.classList.add('on'); return setTimeout(res, 120); }
+      probe.setAttribute('d', w.d); probe.style.opacity = 1;
+      const len = w.el.getTotalLength(), seg = 26, t0 = performance.now(), dur = 900;
+      probe.style.strokeDasharray = `${seg} ${len + seg}`;
+      (function f(now){
+        const p = Math.min(1, (now - t0) / dur);
+        probe.style.strokeDashoffset = seg - p * (len + seg);
+        if (p < 1) requestAnimationFrame(f); else { probe.style.opacity = 0; w.pB.classList.add('on'); res(); }
+      })(t0);
+    });
+  }
+  async function test(list, faultAt){
+    if (busy) return; busy = true;
+    setLed('run', L[lang].run);
+    W.forEach(w => { w.pA.classList.remove('ok','bad','on'); w.pB.classList.remove('ok','bad','on'); w.btn.classList.remove('ok'); });
+    let ok = true;
+    for (const w of list) {
+      focusW(w);
+      await trace(w);
+      const bad = w === faultAt;
+      [w.pA, w.pB].forEach(p => { p.classList.remove('on'); p.classList.add(bad ? 'bad' : 'ok'); });
+      say(`X1:${W.indexOf(w)+1} → ${w.to}:${w.k+1} &nbsp;${bad ? `<s>${L[lang].open}</s>` : `<b>${L[lang].ok}</b>`}`);
+      if (bad) { ok = false; break; }
+      w.btn.classList.add('ok');
+      await wait(reduce ? 0 : 120);
+    }
+    focusW(null);
+    setLed(ok ? 'pass' : 'fail', ok ? L[lang].pass : L[lang].fail);
+    if (ok && list.length === W.length) say(`<b>${L[lang].all}</b>`);
+    busy = false;
+  }
+  const box = document.getElementById('circuits');
+  W.forEach(w => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'cbtn'; b.setAttribute('aria-pressed', 'false');
+    b.innerHTML = `<i style="background:var(${w.col})"></i><span>${w.id} · ${w.fn}</span>`;
+    b.addEventListener('click', () => { W.forEach(o => o.btn.setAttribute('aria-pressed', o === w)); test([w]); });
+    b.addEventListener('mouseenter', () => !busy && focusW(w));
+    b.addEventListener('mouseleave', () => !busy && focusW(null));
+    w.btn = b; box.appendChild(b);
+  });
+  document.getElementById('run').addEventListener('click', () => { W.forEach(o => o.btn.setAttribute('aria-pressed', 'false')); test(W); });
+  // autoplay once when the board is visible
+  const board = document.querySelector('.board');
+  new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { o.disconnect(); setTimeout(() => test(W), reduce ? 0 : 700); } }), {threshold:.5}).observe(board);
+
+  // reveals + process steps
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(e => io.observe(e));
+  const steps = document.querySelectorAll('.step');
+  new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { steps.forEach((s, i) => setTimeout(() => s.classList.add('on'), reduce ? 0 : i * 300)); o.disconnect(); } }), {threshold:.3}).observe(document.getElementById('steps'));
+
+  // mailto form
+  document.getElementById('form').addEventListener('submit', ev => {
+    ev.preventDefault();
+    const f = new FormData(ev.target);
+    const subj = lang === 'tr' ? `Kablo donanımı teklif talebi - ${f.get('ad')}` : `Wire harness quote request - ${f.get('ad')}`;
+    const body = (lang === 'tr'
+      ? `Merhaba,\n\nKablo donanımı için teklif almak istiyoruz.\n\nAd / Firma: ${f.get('ad')}\nE-posta: ${f.get('mail')}\nSektör: ${f.get('sektor')}\nYıllık adet: ${f.get('adet') || '-'}\nNot: ${f.get('not') || '-'}\n\n(Teknik resmi ekte gönderiyoruz.)\n`
+      : `Hello,\n\nWe would like a quote for a wire harness.\n\nName / Company: ${f.get('ad')}\nE-mail: ${f.get('mail')}\nSector: ${f.get('sektor')}\nAnnual volume: ${f.get('adet') || '-'}\nNote: ${f.get('not') || '-'}\n\n(Drawing attached.)\n`);
+    location.href = `mailto:elsi@elsigroup.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+  });
+})();
+</script>
+</body>
+</html>
